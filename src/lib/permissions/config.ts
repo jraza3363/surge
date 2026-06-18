@@ -1,0 +1,252 @@
+import { PermissionsConfig } from "./types";
+
+const ALL_PIPELINE_STAGES = [
+  "allocating_partners",
+  "site_assessment",
+  "final_contract",
+  "engineering_permitting",
+  "installation",
+  "pto",
+  "draft",
+  "lead",
+  "quick_quote",
+] as const;
+
+const ALL_FEATURES = [
+  "dashboard",
+  "pipeline",
+  "inbox",
+  "earnings",
+  "team",
+  "calendar",
+  "support",
+  "settings",
+] as const;
+
+const ALL_SUBTASKS = [
+  "fill_project_creation",
+  "select_mentor",
+  "submit_additional_info",
+  "seller_review",
+  "schedule_client_review",
+  "complete_client_review",
+  "schedule_site_visit",
+  "complete_site_visit",
+  "complete_adjustments",
+  "complete_ep_package",
+  "approve_permit",
+  "land_equipment",
+  "start_installation",
+  "complete_installation",
+  "schedule_inspection",
+  "complete_inspection",
+  "switch_on_system",
+] as const;
+
+export const permissions: PermissionsConfig = {
+  // Admin has full access to everything
+  admin: {
+    allowedPipelineStages: [...ALL_PIPELINE_STAGES],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "marketing",
+      "earnings",
+      "team",
+      "calendar",
+      "map",
+      "university",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [...ALL_SUBTASKS],
+    canSeeAllProjects: true,
+  },
+
+  // Default user has minimal access
+  user: {
+    allowedPipelineStages: [],
+    allowedFeatures: ["dashboard", "support"],
+    allowedSubtasks: [],
+    canSeeAllProjects: false,
+  },
+
+  // Sellers (all types) have same base permissions
+  apprentice_seller: {
+    allowedPipelineStages: [...ALL_PIPELINE_STAGES],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "marketing",
+      "earnings",
+      "team",
+      "calendar",
+      "map",
+      "university",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [
+      "fill_project_creation",
+      "select_mentor",
+      "submit_additional_info",
+      "seller_review",
+      "schedule_client_review",
+      "complete_client_review",
+      "schedule_site_visit",
+      "complete_site_visit",
+    ],
+    canSeeAllProjects: false,
+  },
+  pro_seller: {
+    allowedPipelineStages: [...ALL_PIPELINE_STAGES],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "marketing",
+      "earnings",
+      "team",
+      "calendar",
+      "map",
+      "university",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [
+      "fill_project_creation",
+      "select_mentor",
+      "submit_additional_info",
+      "seller_review",
+      "schedule_client_review",
+      "complete_client_review",
+      "schedule_site_visit",
+      "complete_site_visit",
+    ],
+    canSeeAllProjects: false,
+  },
+  mentor_seller: {
+    allowedPipelineStages: [...ALL_PIPELINE_STAGES],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "marketing",
+      "earnings",
+      "team",
+      "calendar",
+      "map",
+      "university",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [
+      "fill_project_creation",
+      "select_mentor",
+      "submit_additional_info",
+      "seller_review",
+      "schedule_client_review",
+      "complete_client_review",
+      "schedule_site_visit",
+      "complete_site_visit",
+    ],
+    canSeeAllProjects: false,
+  },
+
+  // Mentor has same restrictions as seller
+  mentor: {
+    allowedPipelineStages: [...ALL_PIPELINE_STAGES],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "marketing",
+      "earnings",
+      "team",
+      "calendar",
+      "map",
+      "university",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [
+      "fill_project_creation",
+      "select_mentor",
+      "submit_additional_info",
+      "seller_review",
+      "schedule_client_review",
+      "complete_client_review",
+      "schedule_site_visit",
+      "complete_site_visit",
+    ],
+    canSeeAllProjects: false,
+  },
+
+  // EPC has specific stage access
+  epc: {
+    allowedPipelineStages: [
+      "allocating_partners",
+      "site_assessment",
+      "final_contract",
+      "engineering_permitting",
+      "installation",
+      "pto",
+    ],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "earnings",
+      "team",
+      "calendar",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [
+      "schedule_site_visit",
+      "complete_site_visit",
+      "complete_adjustments",
+      "complete_ep_package",
+      "approve_permit",
+      "land_equipment",
+      "start_installation",
+      "complete_installation",
+      "schedule_inspection",
+      "complete_inspection",
+      "switch_on_system",
+    ],
+    canSeeAllProjects: false,
+  },
+
+  // Product Partners have limited access
+  product_partner: {
+    allowedPipelineStages: [],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "calendar",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [],
+    canSeeAllProjects: false,
+  },
+
+  // Finance Partners have limited access
+  finance_partner: {
+    allowedPipelineStages: [],
+    allowedFeatures: [
+      "dashboard",
+      "pipeline",
+      "inbox",
+      "calendar",
+      "support",
+      "settings",
+    ],
+    allowedSubtasks: [],
+    canSeeAllProjects: false,
+  },
+};

@@ -1,0 +1,121 @@
+{
+    "sections": [
+      {
+        "subTaskId": "lead",
+        "title": "Lead",
+        "tasks": [
+          { "type": "mentor", "label": "Select Mentor", "checked": false },
+          { "type": "surgeReview", "label": "Surge Review & Qualification", "checked": false },
+          { "type": "additionalInfo", "label": "Submit Additional Info", "checked": false },
+          { "type": "requestProposal", "label": "Request Proposal", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "opportunity",
+        "title": "Opportunity",
+        "tasks": [
+          { "type": "preliminaryDesign", "label": "Preliminary Design Completed", "checked": false },
+          { "type": "quickQuoteGenerated", "label": "Quick Quote Generated", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "quick-quoted",
+        "title": "Quick Quoted",
+        "tasks": [
+          { "type": "sellerReview", "label": "Seller Review", "checked": false },
+          { "type": "clientReviewScheduled", "label": "Client Review Scheduled", "checked": false },
+          { "type": "clientReviewCompleted", "label": "Client Review Completed", "checked": false },
+          { "type": "adjustmentsCompleted", "label": "Adjustments Completed", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "final-proposal",
+        "title": "Final Proposal",
+        "tasks": [
+          { "type": "finalProposalSent", "label": "Final Proposal Sent", "checked": false },
+          { "type": "finalProposalSigned", "label": "Final Proposal Signed", "checked": false },
+          { "type": "depositPaid", "label": "Deposit Paid", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "allocating-partners",
+        "title": "Allocating Partners",
+        "tasks": [
+          { "type": "build-partner-selected", "label": "Build Partner Selected", "checked": false },
+          { "type": "build-partner-signed", "label": "Build Partner Signed", "checked": false },
+          { "type": "financing-allocated", "label": "Financing Allocated", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "site-assessment",
+        "title": "Site Assessment",
+        "tasks": [
+          { "type": "sitevisit-schedule", "label": "Site Visit Scheduled", "checked": false },
+          { "type": "sitevisit-complete", "label": "Site Visit Completed", "checked": false },
+          { "type": "adjustment-check", "label": "Adjustments Completed", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "final-contract",
+        "title": "Final Contract",
+        "tasks": [
+          { "type": "send", "label": "Final Contract Sent for Signature", "checked": false },
+          { "type": "sign", "label": "Final Contract Signed", "checked": false },
+          { "type": "pay", "label": "10% Paid", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "engineering-permitting",
+        "title": "Engineering + Permitting",
+        "tasks": [
+          { "type": "upload-package", "label": "Upload and send permit package ", "checked": false },
+          { "type": "approve", "label": "Permit Approved", "checked": false },
+          { "type": "pay", "label": "50% Paid", "checked": false },
+          { "type": "commission", "label": "Commission M1", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "installation",
+        "title": "Installation",
+        "tasks": [
+          { "type": "order", "label": "Equipment Ordered", "checked": false },
+          { "type": "ship", "label": "Equipment Shipped", "checked": false },
+          { "type": "land", "label": "Equipment Landed", "checked": false },
+          { "type": "start", "label": "Installation Started", "checked": false },
+          { "type": "complete", "label": "Installation Completed", "checked": false },
+          { "type": "pay", "label": "35% Paid", "checked": false },
+          { "type": "commission", "label": "Commission M2", "checked": false }
+        ]
+      },
+      {
+        "subTaskId": "pto",
+        "title": "PTO",
+        "tasks": [
+          { "type": "scheduled", "label": "Inspection Scheduled", "checked": false },
+          { "type": "completed", "label": "Inspection Completed", "checked": false },
+          { "type": "pay", "label": "5% Paid", "checked": false },
+          { "type": "switch-on", "label": "System Switched On", "checked": false },
+          { "type": "party-complete", "label": "PTO Party Complete", "checked": false }
+        ]
+      }
+    ],
+    "statuses": [
+      { "statusName": "New", "statusId": "draft" },
+      { "statusName": "Lead", "statusId": "lead" },
+      { "statusName": "Opportunity", "statusId": "opportunity" },
+      { "statusName": "Quick Quoted", "statusId": "quick-quoted" },
+      { "statusName": "Final Proposal", "statusId": "final-proposal" },
+      { "statusName": "Allocating Partners", "statusId": "allocating-partners" },
+      { "statusName": "Site Assessment", "statusId": "site-assessment" },
+      { "statusName": "Final Contract", "statusId": "final-contract" },
+      { "statusName": "Engineering + Permitting", "statusId": "engineering-permitting" },
+      { "statusName": "Installation", "statusId": "installation" },
+      { "statusName": "PTO", "statusId": "pto" },
+      { "statusName": "Lost", "statusId": "lost" },
+      { "statusName": "Abandoned", "statusId": "abandoned" }
+    ]
+  }
+  
+
+
+  

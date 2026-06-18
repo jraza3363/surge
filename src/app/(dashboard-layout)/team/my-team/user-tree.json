@@ -1,0 +1,1304 @@
+[
+  {
+    "User Name": "Charles Thompson",
+    "Name": "Charles Thompson",
+    "User Type": "Strategist",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brian Oates",
+    "Name": "Brian Oates",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Ashley C Chriscoe",
+    "Name": "Ashley C Chriscoe",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Xander Lee",
+    "Name": "Xander Lee",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Lisa Bailey Harper",
+    "Name": "Lisa Bailey Harper",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Karen Hasson",
+    "Name": "Karen Hasson",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Sarah Walker",
+    "Name": "Sarah Walker",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Mike Layser",
+    "Name": "Mike Layser",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "James Pateras",
+    "Name": "James Pateras",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "R. Craig Blume",
+    "Name": "R. Craig Blume",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ali Turner",
+    "Name": "Ali Turner",
+    "User Type": "Admin",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Dane David",
+    "Name": "Dane David",
+    "User Type": "Scout",
+    "Sponsor": "Denise David",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Austin Frogge",
+    "Name": "Austin Frogge",
+    "User Type": "Admin",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Kevin Forte",
+    "Name": "Kevin Forte",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Davis Pfund",
+    "Name": "Davis Pfund",
+    "User Type": "Strategist",
+    "Sponsor": "Karen Hasson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Talithia Morris",
+    "Name": "Talithia Morris",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Denise David",
+    "Name": "Denise David",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Amanda Showell",
+    "Name": "Amanda Showell",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Amanda Showell",
+    "Name": "Amanda Showell",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Paul Anthony Loza",
+    "Name": "Paul Anthony Loza",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Eric Williams Jr.",
+    "Name": "Eric Williams Jr.",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Zerodraft",
+    "Name": "Mitchell Fischler",
+    "User Type": "Strategist",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Mark Cole",
+    "Name": "Mark Cole",
+    "User Type": "Strategist",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Menderson Michaud",
+    "Name": "Menderson Michaud",
+    "User Type": "Strategist",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Maggie Olson",
+    "Name": "Maggie Olson",
+    "User Type": "Strategist",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Timothy Schaake",
+    "Name": "Timothy Schaake",
+    "User Type": "Strategist",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Paul Corey",
+    "Name": "Paul Corey",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Kerry Fries",
+    "Name": "Kerry Fries",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Coy F Yancy",
+    "Name": "Coy F Yancy",
+    "User Type": "Strategist",
+    "Sponsor": "James Pateras",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Sherwin Jarmon",
+    "Name": "Sherwin Jarmon",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Cristian Ocampo",
+    "Name": "Cristian Ocampo",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Cyndy Clemens",
+    "Name": "Cyndy Clemens",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jason Davis",
+    "Name": "Jason Davis",
+    "User Type": "Scout",
+    "Sponsor": "Eric Williams Jr.",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Elisha Frisco",
+    "Name": "Elisha Frisco",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Justin  Feldman",
+    "Name": "Justin  Feldman",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Gary Givaudon",
+    "Name": "Gary Givaudon",
+    "User Type": "Strategist",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Mark Moholt",
+    "Name": "Mark Moholt",
+    "User Type": "Scout",
+    "Sponsor": "Brian Oates",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Loris Ramon Ferrari",
+    "Name": "Loris Ramon Ferrari",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jose Laulopez",
+    "Name": "Jose Laulopez",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ryan Zillion",
+    "Name": "Ryan Zillion",
+    "User Type": "Scout",
+    "Sponsor": "Eric Williams Jr.",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Daniel Dawson",
+    "Name": "Daniel Dawson",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Christian Jovenich",
+    "Name": "Christian Jovenich",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Amir Ahmadi",
+    "Name": "Amir Ahmadi",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Jonah Cutler",
+    "Name": "Jonah Cutler",
+    "User Type": "Strategist",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Braden Sherwood",
+    "Name": "Braden Sherwood",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Nick Ellis",
+    "Name": "Nick Ellis",
+    "User Type": "Scout",
+    "Sponsor": "Timothy Schaake",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Latoya Black",
+    "Name": "Latoya Black",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Freddy Castro Jr",
+    "Name": "Freddy Castro Jr",
+    "User Type": "Strategist",
+    "Sponsor": "James Pateras",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Corey O'Maille",
+    "Name": "Corey O'Maille",
+    "User Type": "Strategist",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Timothy Neal",
+    "Name": "Timothy Neal",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "William Price",
+    "Name": "William Price",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ulysse Fotso",
+    "Name": "Ulysse Fotso",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Beth Ann Lederer",
+    "Name": "Beth Ann Lederer",
+    "User Type": "Strategist",
+    "Sponsor": "Karen Hasson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brett George",
+    "Name": "Brett George",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Monique Kaplan",
+    "Name": "Monique Kaplan",
+    "User Type": "Strategist",
+    "Sponsor": "Davis Pfund",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Jessica Camarillo",
+    "Name": "Jessica Camarillo",
+    "User Type": "Strategist",
+    "Sponsor": "Jonah Cutler",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Kevin Cheung",
+    "Name": "Kevin Cheung",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Joel Kaminski",
+    "Name": "Joel Kaminski",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Gabriel Harrison",
+    "Name": "Gabriel Harrison",
+    "User Type": "Strategist",
+    "Sponsor": "Coy F Yancy",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Larry Araiza Jr",
+    "Name": "Larry Araiza Jr",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Powur",
+    "Name": "Mark Rouse",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Michael Howard",
+    "Name": "Michael Howard",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Raed Shteiwi",
+    "Name": "Raed Shteiwi",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Neelesh Tandon",
+    "Name": "Neelesh Tandon",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Active"
+  },
+  {
+    "User Name": "James Mesaros",
+    "Name": "James Mesaros",
+    "User Type": "Strategist",
+    "Sponsor": "Davis Pfund",
+    "Status": "Paused"
+  },
+  {
+    "User Name": "Todd P Simon",
+    "Name": "Todd P Simon",
+    "User Type": "Strategist",
+    "Sponsor": "James Pateras",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Carlos Martinez",
+    "Name": "Carlos Martinez",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Dave Bradburn",
+    "Name": "Dave Bradburn",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Nabiyah Baht Yehuda",
+    "Name": "Nabiyah Baht Yehuda",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Marvin Lara",
+    "Name": "Marvin Lara",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Abraham Edward",
+    "Name": "Abraham Edward",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Dewayne Smith",
+    "Name": "Dewayne Smith",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Robert Dunn",
+    "Name": "Robert Dunn",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Active"
+  },
+  {
+    "User Name": "David Ringo",
+    "Name": "David Ringo",
+    "User Type": "Mentor",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brian Heilman",
+    "Name": "Brian Heilman",
+    "User Type": "Strategist",
+    "Sponsor": "Karen Hasson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Karl Wilkins",
+    "Name": "Karl Wilkins",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Lexx Thompson",
+    "Name": "Lexx Thompson",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Chris Ebersberg",
+    "Name": "Chris Ebersberg",
+    "User Type": "Mentor",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Scott Phillips",
+    "Name": "Scott Phillips",
+    "User Type": "Strategist",
+    "Sponsor": "Jonah Cutler",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Mary Tracy",
+    "Name": "Mary Tracy",
+    "User Type": "Strategist",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "Whitnie Payne",
+    "Name": "Whitnie Payne",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Unpaid"
+  },
+  {
+    "User Name": "David Bennett",
+    "Name": "David Bennett",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brian Braxton",
+    "Name": "Brian Braxton",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Curtis Bailey",
+    "Name": "Curtis Bailey",
+    "User Type": "Strategist",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ibrahim Hamdan",
+    "Name": "Ibrahim Hamdan",
+    "User Type": "Strategist",
+    "Sponsor": "Cesar Flores",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Lou Hillier",
+    "Name": "Lou Hillier",
+    "User Type": "Strategist",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Richard Lelito",
+    "Name": "Richard Lelito",
+    "User Type": "Strategist",
+    "Sponsor": "Talithia Morris",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Salil Arora",
+    "Name": "Salil Arora",
+    "User Type": "Strategist",
+    "Sponsor": "Eric Williams Jr.",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Tara Estabrook",
+    "Name": "Tara Estabrook",
+    "User Type": "Strategist",
+    "Sponsor": "Beth Ann Lederer",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Muhammad McNeill",
+    "Name": "Muhammad McNeill",
+    "User Type": "Strategist",
+    "Sponsor": "Nadiyah Mcneill",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Nadiyah Mcneill",
+    "Name": "Nadiyah Mcneill",
+    "User Type": "Strategist",
+    "Sponsor": "Whitnie Payne",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Sage Jollofsky",
+    "Name": "Sage Jollofsky",
+    "User Type": "Strategist",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Grayson Powell",
+    "Name": "Grayson Powell",
+    "User Type": "Strategist",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Amber Rose Castellon",
+    "Name": "Amber Rose Castellon",
+    "User Type": "Strategist",
+    "Sponsor": "Sage Jollofsky",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Cesar Flores",
+    "Name": "Cesar Flores",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Cancelled"
+  },
+  {
+    "User Name": "Susan George",
+    "Name": "Susan George",
+    "User Type": "Strategist",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Michael Bonk",
+    "Name": "Michael Bonk",
+    "User Type": "Scout",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ron Maurer",
+    "Name": "Ron Maurer",
+    "User Type": "Scout",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Linda Callahan",
+    "Name": "Linda Callahan",
+    "User Type": "Strategist",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Michelle Brunetti Ball",
+    "Name": "Michelle Brunetti Ball",
+    "User Type": "Strategist",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Drew Sugarman",
+    "Name": "Drew Sugarman",
+    "User Type": "Strategist",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Forrist Tanner Lytehaause",
+    "Name": "Forrist Tanner Lytehaause",
+    "User Type": "Scout",
+    "Sponsor": "Sherry Erickson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Bill Conley",
+    "Name": "Bill Conley",
+    "User Type": "Strategist",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jay Abramovitz",
+    "Name": "Jay Abramovitz",
+    "User Type": "Scout",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Neil Krause",
+    "Name": "Neil Krause",
+    "User Type": "Strategist",
+    "Sponsor": "James Pateras",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Justin Draplin",
+    "Name": "Justin Draplin",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Charles Dunnington",
+    "Name": "Charles Dunnington",
+    "User Type": "Strategist",
+    "Sponsor": "Kenya Langford",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brenda Steele",
+    "Name": "Brenda Steele",
+    "User Type": "Scout",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Luke Dix",
+    "Name": "Luke Dix",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "John Dix",
+    "Name": "John Dix",
+    "User Type": "Mentor",
+    "Sponsor": "Ali Turner",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Andrew Langston",
+    "Name": "Andrew Langston",
+    "User Type": "Scout",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Lillian Getchell",
+    "Name": "Lillian Getchell",
+    "User Type": "Scout",
+    "Sponsor": "Amber Rose Castellon",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ronald Golansky",
+    "Name": "Ronald Golansky",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Njah Simon Tetuh",
+    "Name": "Njah Simon Tetuh",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Sherry Erickson",
+    "Name": "Sherry Erickson",
+    "User Type": "Strategist",
+    "Sponsor": "Chris Ebersberg",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jonathan Twomey",
+    "Name": "Jonathan Twomey",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "William Ibarra",
+    "Name": "William Ibarra",
+    "User Type": "Scout",
+    "Sponsor": "Ronald Golansky",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Afia Owusu",
+    "Name": "Afia Owusu",
+    "User Type": "Scout",
+    "Sponsor": "Charles Dunnington",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Xavier Bruce",
+    "Name": "Xavier Bruce",
+    "User Type": "Scout",
+    "Sponsor": "Kenya Langford",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Binita Shah",
+    "Name": "Binita Shah",
+    "User Type": "Strategist",
+    "Sponsor": "Eric Williams Jr.",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Kenya Langford",
+    "Name": "Kenya Langford",
+    "User Type": "Strategist",
+    "Sponsor": "Beth Ann Lederer",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Allison Bennett",
+    "Name": "Allison Bennett",
+    "User Type": "Scout",
+    "Sponsor": "Kenya Langford",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Colin Seely",
+    "Name": "Colin Seely",
+    "User Type": "Scout",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Kevin Prior",
+    "Name": "Kevin Prior",
+    "User Type": "Scout",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Andrew J Rosenthal",
+    "Name": "Andrew J Rosenthal",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Matthew Shear",
+    "Name": "Matthew Shear",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Carlos Zaruma",
+    "Name": "Carlos Zaruma",
+    "User Type": "Scout",
+    "Sponsor": "Rachel Zacharie",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Rose Burkhart",
+    "Name": "Rose Burkhart",
+    "User Type": "Strategist",
+    "Sponsor": "Amber Rose Castellon",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jessie Hensley",
+    "Name": "Jessie Hensley",
+    "User Type": "Strategist",
+    "Sponsor": "Tara Estabrook",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jacqueline Sanchez",
+    "Name": "Jacqueline Sanchez",
+    "User Type": "Scout",
+    "Sponsor": "Linda Callahan",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Tim Attoh",
+    "Name": "Tim Attoh",
+    "User Type": "Scout",
+    "Sponsor": "Karen Hasson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brad Carmody",
+    "Name": "Brad Carmody",
+    "User Type": "Scout",
+    "Sponsor": "Neil Krause",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Paul Cuevas",
+    "Name": "Paul Cuevas",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Irv Betch",
+    "Name": "Irv Betch",
+    "User Type": "Scout",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Dylan Nunn",
+    "Name": "Dylan Nunn",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Daneke Callahan",
+    "Name": "Daneke Callahan",
+    "User Type": "Scout",
+    "Sponsor": "Sherry Erickson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Sean Westwood",
+    "Name": "Sean Westwood",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brock G. Lee",
+    "Name": "Brock G. Lee",
+    "User Type": "Scout",
+    "Sponsor": "Eric Montgomery",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Gerald DeVito",
+    "Name": "Gerald DeVito",
+    "User Type": "Scout",
+    "Sponsor": "Karen Hasson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Nick Patrick",
+    "Name": "Nick Patrick",
+    "User Type": "Scout",
+    "Sponsor": "Rachel Zacharie",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Deven Brewton",
+    "Name": "Deven Brewton",
+    "User Type": "Scout",
+    "Sponsor": "Matthew Shear",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Muhammad Ali Mumtaz",
+    "Name": "Muhammad Ali Mumtaz",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jayson Levin",
+    "Name": "Jayson Levin",
+    "User Type": "Scout",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Bruce Prediger",
+    "Name": "Bruce Prediger",
+    "User Type": "Strategist",
+    "Sponsor": "Eric Williams Jr.",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Christopher Mitchell",
+    "Name": "Christopher Mitchell",
+    "User Type": "Strategist",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Edward Zajac",
+    "Name": "Edward Zajac",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Jan Thurman",
+    "Name": "Jan Thurman",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Eric Montgomery",
+    "Name": "Eric Montgomery",
+    "User Type": "Strategist",
+    "Sponsor": "Tara Estabrook",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Rachel Zacharie",
+    "Name": "Rachel Zacharie",
+    "User Type": "Mentor",
+    "Sponsor": "Beth Ann Lederer",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Carol Cole-Lewis",
+    "Name": "Carol Cole-Lewis",
+    "User Type": "Scout",
+    "Sponsor": "Tara Estabrook",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Andrew Herrmann",
+    "Name": "Andrew Herrmann",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Michael Bereson",
+    "Name": "Michael Bereson",
+    "User Type": "Scout",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Halley E Parks Albers",
+    "Name": "Halley E Parks Albers",
+    "User Type": "Scout",
+    "Sponsor": "Curtis Bailey",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Madelyn Babcock",
+    "Name": "Madelyn Babcock",
+    "User Type": "Scout",
+    "Sponsor": "Sherry Erickson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Amit Tschand",
+    "Name": "Amit Tschand",
+    "User Type": "Scout",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "David Florez",
+    "Name": "David Florez",
+    "User Type": "Scout",
+    "Sponsor": "Amber Rose Castellon",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Dimitri Jackson",
+    "Name": "Dimitri Jackson",
+    "User Type": "Scout",
+    "Sponsor": "Amber Rose Castellon",
+    "Status": "Active"
+  },
+  {
+    "User Name": "John Hutchcroft",
+    "Name": "John Hutchcroft",
+    "User Type": "Strategist",
+    "Sponsor": "Matthew Shear",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Oscar Cuevas",
+    "Name": "Oscar Cuevas",
+    "User Type": "Scout",
+    "Sponsor": "Sherry Erickson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Cyrus Braswell",
+    "Name": "Cyrus Braswell",
+    "User Type": "Scout",
+    "Sponsor": "Davis Pfund",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Bruce Speidel",
+    "Name": "Bruce Speidel",
+    "User Type": "Scout",
+    "Sponsor": "Sherry Erickson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Vincent DeVito",
+    "Name": "Vincent DeVito",
+    "User Type": "Scout",
+    "Sponsor": "Karen Hasson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "James Hoeger",
+    "Name": "James Hoeger",
+    "User Type": "Strategist",
+    "Sponsor": "Matthew Shear",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Cory J Lange",
+    "Name": "Cory J Lange",
+    "User Type": "Strategist",
+    "Sponsor": "Matthew Shear",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Robert J Addyman",
+    "Name": "Robert J Addyman",
+    "User Type": "Scout",
+    "Sponsor": "Michelle Brunetti Ball",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ahmad Salah*",
+    "Name": "Ahmad Salah",
+    "User Type": "Strategist",
+    "Sponsor": "Linda Callahan",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Patricia Wisher",
+    "Name": "Patricia Wisher",
+    "User Type": "Scout",
+    "Sponsor": "Eric Montgomery",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Yaminha Hebrank",
+    "Name": "Yaminha Hebrank",
+    "User Type": "Scout",
+    "Sponsor": "Tara Estabrook",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Steven Fusco",
+    "Name": "Steven Fusco",
+    "User Type": "Strategist",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Aslam Home",
+    "Name": "Aslam Home",
+    "User Type": "Scout",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Dave Davidson",
+    "Name": "Dave Davidson",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Michael Lopez",
+    "Name": "Michael Lopez",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Matthew Koren",
+    "Name": "Matthew Koren",
+    "User Type": "Scout",
+    "Sponsor": "Matthew Shear",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Geoff Morris",
+    "Name": "Geoff Morris",
+    "User Type": "Scout",
+    "Sponsor": "Eric Williams Jr.",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Rick Wegner",
+    "Name": "Rick Wegner",
+    "User Type": "Scout",
+    "Sponsor": "R. Craig Blume",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Eoin Carey",
+    "Name": "Eoin Carey",
+    "User Type": "Strategist",
+    "Sponsor": "David Ringo",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Brian Buckley",
+    "Name": "Brian Buckley",
+    "User Type": "Scout",
+    "Sponsor": "John Dix",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Yellowblue LED",
+    "Name": "Tim the Light Guy Truesdale",
+    "User Type": "Scout",
+    "Sponsor": "John Hutchcroft",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Florida Energy Advisors",
+    "Name": "Mark Chavez",
+    "User Type": "Scout",
+    "Sponsor": "Charles Thompson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "The Commonstead",
+    "Name": "Charles Thompson",
+    "User Type": "Scout",
+    "Sponsor": "Charles Thompson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Ashley Warren",
+    "Name": "Ashley Warren",
+    "User Type": "Scout",
+    "Sponsor": "Charles Thompson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Mike Brady",
+    "Name": "Michael Brady",
+    "User Type": "Scout",
+    "Sponsor": "Charles Thompson",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Energy Agent",
+    "Name": "David Venafro",
+    "User Type": "Scout",
+    "Sponsor": "",
+    "Status": "Active"
+  },
+  {
+    "User Name": "The Commonstead",
+    "Name": "Matthew Britt",
+    "User Type": "Scout",
+    "Sponsor": "Charles Thompson,The Commonstead",
+    "Status": "Active"
+  },
+  {
+    "User Name": "Fairfield Brands LLC",
+    "Name": "Lenny Fairfield",
+    "User Type": "Scout",
+    "Sponsor": "Charles Thompson,The Commonstead",
+    "Status": "Active"
+  },
+  {
+    "User Name": "SunshineIsFree Llc",
+    "Name": "Vincent Costa",
+    "User Type": "Scout",
+    "Sponsor": "Tara Estabrook",
+    "Status": "Active"
+  }
+]

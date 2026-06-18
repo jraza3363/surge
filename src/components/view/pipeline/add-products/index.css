@@ -1,0 +1,21 @@
+/* DialogContent ke liye custom styles */
+.custom-dialog-content {
+    min-width: 725px;
+    border-radius: 12px !important; /* Fully rounded corners */
+    background-color: #121212;
+    border: 1px solid rgb(85, 85, 85);
+    color: white;
+    max-height: 100vh;
+    overflow: hidden;
+  }
+  
+  /* DialogTrigger ke liye custom styles */
+  .custom-dialog-trigger {
+    width: fit-content;
+    border-radius: 9999px; /* Fully rounded corners */
+    background: linear-gradient(to top, #E3FF00, #EBF44B, #FFFFFF);
+    color: black;
+    padding: 0 24px;
+    height: 40px;
+    font-weight: 600;
+  }
